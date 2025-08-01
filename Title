@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Acceso no oficial</title>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <h1>Este enlace no es oficial</h1>
+    <p>Hiciste clic en un enlace que no pertenece a nuestros canales oficiales.</p>
+  </body>
+</html>
